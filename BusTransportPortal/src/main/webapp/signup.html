@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Bus Transport Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<script src="js/script.js"></script>
+    <div class="auth-wrapper wide">
+        <div class="card">
+            <div class="brand-header">
+                <span class="brand-pill">BUS TRANSPORT PASS</span>
+                <h1>Bus Pass Registration</h1>
+                <p class="subtitle">Create your account and register your route, boarding stop, and pass fee.</p>
+            </div>
+
+            <form action="signup" method="post" class="form-stack">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" required placeholder="e.g. kavin_r">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required placeholder="Create a password">
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="e.g. kavin@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="route">Bus Route</label>
+                        <select id="route" name="route" required>
+                            <option value="">-- Select Route --</option>
+                            <option value="R01 - Gandhipuram">R01 - Gandhipuram</option>
+                            <option value="R02 - Ukkadam">R02 - Ukkadam</option>
+                            <option value="R03 - Singanallur">R03 - Singanallur</option>
+                            <option value="R04 - RS Puram">R04 - RS Puram</option>
+                            <option value="R05 - Pollachi">R05 - Pollachi</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="stop">Boarding Stop</label>
+                        <input type="text" id="stop" name="stop" required placeholder="e.g. Peelamedu">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="boardingTime">Boarding Time</label>
+                        <input type="time" id="boardingTime" name="boardingTime" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fee">Pass Fee (&#8377;)</label>
+                        <input type="number" id="fee" name="fee" step="0.01" min="0" required placeholder="e.g. 12500">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary">Register Bus Pass</button>
+            </form>
+
+            <p class="switch-link">Already have a bus pass? <a href="login.html">Login here</a></p>
+            <footer class="card-footer">Student: 33</footer>
+        </div>
+    </div>
+</body>
+</html>

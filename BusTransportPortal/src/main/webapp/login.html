@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Bus Transport Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<script src="js/script.js"></script>
+    <div class="auth-wrapper">
+        <div class="card">
+            <div class="brand-header">
+                <span class="brand-pill">BUS TRANSPORT PASS</span>
+                <h1>Portal Login</h1>
+                <p class="subtitle">Sign in to view active bus passes and boarding schedules.</p>
+            </div>
+
+            <form action="login" method="post" class="form-stack">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" required placeholder="Enter your username">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Enter your password">
+                </div>
+
+                <button type="submit" class="btn-primary">Login</button>
+            </form>
+
+            <p class="switch-link">New passenger? <a href="signup.html">Create a Bus Pass</a></p>
+            <footer class="card-footer">Student: 33</footer>
+        </div>
+    </div>
+</body>
+</html>
