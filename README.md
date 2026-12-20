@@ -1,5 +1,4 @@
-[readme.md](https://github.com/user-attachments/files/36604730/readme.md)
-# Bus Transport Pass Portal
+[readme.md](https://github.com/user-attachments/files/36604779/readme.md)# Bus Transport Pass Portal
 
 A dynamic Java web application for registering and managing bus transport passes. Built with **Java Servlets**, **JDBC**, **MySQL**, and **Vanilla JavaScript**, the project follows a clean four-layer architecture (**Model – DAO – Servlet – Util**) and features a responsive dark-slate interface.
 
@@ -28,16 +27,16 @@ A dynamic Java web application for registering and managing bus transport passes
 ```text
 BusTransportPortal/
 ├── src/main/java/
-│   ├── com/bustransport/model/
+│   ├── model/
 │   │   └── BusPassUser.java          # POJO representing a bus pass holder
-│   ├── com/bustransport/dao/
+│   ├── DAO/
 │   │   └── BusPassUserDAO.java       # All SQL operations using PreparedStatement
-│   ├── com/bustransport/servlet/
+│   ├── Controller/
 │   │   ├── SignupServlet.java        # Handles registration requests
 │   │   ├── LoginServlet.java         # Authenticates users & creates HttpSession
 │   │   ├── WelcomeServlet.java       # Session-protected dashboard view
 │   │   └── LogoutServlet.java        # Invalidates session & redirects to login
-│   └── com/bustransport/util/
+│   └── Util/
 │       └── DBUtil.java               # Centralized MySQL connection provider
 └── src/main/webapp/
     ├── css/
